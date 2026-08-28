@@ -1,0 +1,101 @@
+Repository,Stars,Forks,Open_Issues,Watchers,Size_KB,Language,Default_Branch,License,Archived,Visibility,Created_At,Updated_At
+openclaw/openclaw,387918,81451,5754,1748,3030711,TypeScript,main,Other,False,public,2025-11-24T10:16:47Z,2026-08-28T16:45:39Z
+expo/expo,51870,13675,749,389,3765388,TypeScript,main,MIT License,False,public,2016-08-15T17:14:25Z,2026-08-28T16:45:36Z
+NousResearch/hermes-agent,237663,48230,36924,926,791922,Python,main,MIT License,False,public,2025-07-22T22:22:28Z,2026-08-28T16:45:00Z
+freeCodeCamp/freeCodeCamp,454733,46066,232,8597,580410,TypeScript,main,"BSD 3-Clause ""New"" or ""Revised"" License",False,public,2014-12-24T17:49:19Z,2026-08-28T16:44:48Z
+twentyhq/twenty,55788,8780,177,218,1767274,TypeScript,main,Other,False,public,2022-12-01T13:04:40Z,2026-08-28T16:44:50Z
+anomalyco/opencode,202144,26248,5693,781,487207,TypeScript,dev,MIT License,False,public,2025-04-30T20:08:00Z,2026-08-28T16:44:40Z
+elastic/elasticsearch,77874,26065,5972,2630,1741613,Java,main,Other,False,public,2010-02-08T13:20:56Z,2026-08-28T16:43:35Z
+astral-sh/uv,89192,3524,2854,180,196885,Rust,main,Apache License 2.0,False,public,2023-10-02T20:24:11Z,2026-08-28T16:43:01Z
+aaif-goose/goose,53612,6129,220,294,966915,Rust,main,Apache License 2.0,False,public,2024-08-23T19:03:36Z,2026-08-28T16:45:07Z
+lobehub/lobehub,82069,15841,829,307,894296,TypeScript,canary,Other,False,public,2023-05-21T07:19:12Z,2026-08-28T16:43:11Z
+oven-sh/bun,95771,5018,8584,628,967827,Rust,main,Other,False,public,2021-04-14T00:48:17Z,2026-08-28T16:41:59Z
+denoland/deno,108334,6358,1534,1425,248714,Rust,main,MIT License,False,public,2018-05-15T01:34:26Z,2026-08-28T16:44:15Z
+santifer/career-ops,69059,13048,300,260,57697,JavaScript,main,MIT License,False,public,2026-04-04T18:21:18Z,2026-08-28T16:44:45Z
+pytorch/pytorch,102650,29024,17410,1804,1509808,Python,main,Other,False,public,2016-08-13T05:26:41Z,2026-08-28T16:40:41Z
+rclone/rclone,59433,5345,1243,565,251414,Go,master,MIT License,False,public,2014-03-16T16:19:57Z,2026-08-28T16:44:20Z
+openai/codex,119506,18228,14237,615,580382,Rust,main,Apache License 2.0,False,public,2025-04-13T05:37:54Z,2026-08-28T16:42:17Z
+stablyai/orca,55934,3812,4758,112,639902,TypeScript,main,MIT License,False,public,2026-03-17T03:28:57Z,2026-08-28T16:46:21Z
+koala73/worldmonitor,84653,12710,356,492,194643,TypeScript,main,GNU Affero General Public License v3.0,False,public,2026-01-08T17:26:06Z,2026-08-28T16:38:05Z
+paperclipai/paperclip,79554,14588,5416,385,214850,TypeScript,master,MIT License,False,public,2026-03-02T15:01:51Z,2026-08-28T16:37:17Z
+langflow-ai/langflow,153796,9953,997,541,1489477,Python,main,MIT License,False,public,2023-02-08T22:28:03Z,2026-08-28T16:38:52Z
+commaai/openpilot,63527,11293,137,1319,2462477,Python,master,MIT License,False,public,2016-11-24T01:33:30Z,2026-08-28T16:41:06Z
+spring-projects/spring-framework,60208,38768,502,3268,244675,Java,main,Apache License 2.0,False,public,2010-12-08T04:04:45Z,2026-08-28T16:39:46Z
+dbeaver/dbeaver,51574,4360,3364,548,218273,Java,devel,Apache License 2.0,False,public,2015-10-21T08:26:28Z,2026-08-28T16:40:32Z
+diegosouzapw/OmniRoute,57404,7894,188,341,449687,TypeScript,release/v3.8.51,MIT License,False,public,2026-02-13T12:38:31Z,2026-08-28T16:45:27Z
+ollama/ollama,179641,17596,3821,1003,91804,Go,main,MIT License,False,public,2023-06-26T19:39:32Z,2026-08-28T16:36:31Z
+microsoft/vscode,189751,41869,20157,3529,1383022,TypeScript,main,MIT License,False,public,2015-09-03T20:23:38Z,2026-08-28T16:35:53Z
+flutter/flutter,178691,31013,13177,3551,466867,Dart,master,"BSD 3-Clause ""New"" or ""Revised"" License",False,public,2015-03-06T22:54:58Z,2026-08-28T16:37:03Z
+rust-lang/rust,116317,15471,12597,1550,980409,Rust,main,Apache License 2.0,False,public,2010-06-16T20:39:03Z,2026-08-28T16:35:38Z
+crewAIInc/crewAI,57742,8273,766,392,290967,Python,main,MIT License,False,public,2023-10-27T03:26:59Z,2026-08-28T16:39:45Z
+bmad-code-org/BMAD-METHOD,52417,5964,126,409,52546,JavaScript,main,Other,False,public,2025-04-13T14:54:25Z,2026-08-28T16:39:24Z
+BerriAI/litellm,57486,10991,4891,227,1491260,Python,litellm_internal_staging,Other,False,public,2023-07-27T00:09:52Z,2026-08-28T16:30:50Z
+usestrix/strix,59049,6448,320,263,13401,Python,main,Apache License 2.0,False,public,2025-08-05T21:28:30Z,2026-08-28T16:42:08Z
+python/cpython,75022,35287,9629,1639,868600,Python,main,Other,False,public,2017-02-10T19:23:51Z,2026-08-28T16:27:38Z
+vllm-project/vllm,90316,21350,7159,598,268669,Python,main,Apache License 2.0,False,public,2023-02-09T11:23:20Z,2026-08-28T16:45:41Z
+open-webui/open-webui,150227,21932,224,648,411948,Python,main,Other,False,public,2023-10-06T22:08:27Z,2026-08-28T16:46:42Z
+AdamPlatin123/awesome-dsh-plugins,1424,148,7,0,23165,Python,main,MIT License,False,public,2026-08-04T21:46:54Z,2026-08-28T16:39:41Z
+ILoveBingLu/CipherTalk,2158,610,14,3,58957,TypeScript,main,Other,False,public,2026-01-08T09:20:48Z,2026-08-28T15:25:38Z
+platonai/Browser4,1113,150,15,19,81975,Kotlin,main,Apache License 2.0,False,public,2018-03-12T12:00:26Z,2026-08-28T06:11:21Z
+microsoft/pxt,2301,643,351,90,356541,TypeScript,master,MIT License,False,public,2016-01-24T19:35:52Z,2026-08-28T16:47:01Z
+PostHog/posthog,39404,3306,5123,135,6690147,Python,master,Other,False,public,2020-01-23T22:46:58Z,2026-08-28T16:47:17Z
+ssnangua/ColorTxt,1476,87,8,10,72175,TypeScript,main,Mozilla Public License 2.0,False,public,2026-04-03T14:50:37Z,2026-08-28T16:21:00Z
+PrismarineJS/mineflayer,7383,1476,494,95,13115,JavaScript,master,MIT License,False,public,2011-01-23T09:41:55Z,2026-08-28T16:46:55Z
+LizardByte/Sunshine,40635,2065,149,147,113577,C++,master,GNU General Public License v3.0,False,public,2021-12-15T23:38:57Z,2026-08-28T16:46:15Z
+hail-is/hail,1070,267,364,49,138624,Python,main,MIT License,False,public,2015-10-27T20:55:42Z,2026-08-28T16:47:04Z
+mthcht/awesome-lists,1894,235,24,38,50867999,YARA,main,MIT License,False,public,2022-12-11T10:45:11Z,2026-08-28T16:46:57Z
+MIgHTy-alIeN/ai-trader-bot,2689,1897,14,1019,8001,Solidity,main,Other,False,public,2026-07-17T09:45:22Z,2026-08-28T16:46:42Z
+BuilderIO/agent-native,4599,435,62,8,280628,TypeScript,main,No License,False,public,2026-03-12T14:57:10Z,2026-08-28T16:46:14Z
+alookai/alook,1165,186,84,8,69292,TypeScript,main,Apache License 2.0,False,public,2026-04-03T15:53:08Z,2026-08-28T16:46:44Z
+visualboyadvance-m/visualboyadvance-m,3908,374,213,107,92354,C++,master,GNU General Public License v2.0,False,public,2015-06-10T23:43:02Z,2026-08-28T16:47:24Z
+MetaMask/metamask-mobile,3013,1656,1870,144,2182338,TypeScript,main,Other,False,public,2018-07-18T11:47:08Z,2026-08-28T16:45:24Z
+CocoaPods/Specs,6816,8955,18,259,1315704,,master,No License,False,public,2011-09-11T13:47:10Z,2026-08-28T16:47:11Z
+libbpf/libbpf-rs,1012,171,10,24,6806,Rust,master,Other,False,public,2020-04-12T22:27:59Z,2026-08-28T16:46:12Z
+freebsd/freebsd-src,9296,3410,175,454,3447967,C,main,Other,False,public,2011-09-05T12:55:55Z,2026-08-28T16:47:27Z
+ag-ui-protocol/ag-ui,15600,1406,330,89,56588,Python,main,MIT License,False,public,2025-05-07T12:49:37Z,2026-08-28T16:45:07Z
+vitali87/code-graph-rag,4841,644,42,37,75525,Python,main,MIT License,False,public,2025-06-16T14:31:57Z,2026-08-28T16:45:31Z
+liquibase/liquibase,5596,1971,250,135,230827,Java,main,Other,False,public,2011-07-08T20:08:20Z,2026-08-28T16:45:51Z
+UI5/webcomponents,1771,285,226,52,175471,TypeScript,main,Apache License 2.0,False,public,2019-01-24T17:09:23Z,2026-08-28T16:46:26Z
+prometheus/node_exporter,13736,2705,310,169,13212,Go,master,Apache License 2.0,False,public,2013-04-18T14:44:52Z,2026-08-28T16:46:50Z
+stripe/stripe-ios,2565,1067,291,106,2806919,Swift,master,MIT License,False,public,2012-11-12T16:55:08Z,2026-08-28T16:44:57Z
+TracecatHQ/tracecat,3782,408,127,22,123779,Python,main,GNU Affero General Public License v3.0,False,public,2024-02-27T06:48:32Z,2026-08-28T16:45:19Z
+rstudio/bookdown,4069,1281,230,126,7236,JavaScript,main,GNU General Public License v3.0,False,public,2015-10-28T05:03:18Z,2026-08-28T16:45:09Z
+jdx/mise,33173,1400,72,43,92681,Rust,main,MIT License,False,public,2023-01-09T14:44:21Z,2026-08-28T16:45:30Z
+QwenLM/qwen-code,27457,2952,1294,138,1131990,TypeScript,main,Apache License 2.0,False,public,2025-06-26T01:37:46Z,2026-08-28T16:45:49Z
+nix-community/NUR,1938,532,37,16,27588,Python,main,MIT License,False,public,2018-02-28T18:49:50Z,2026-08-28T16:45:52Z
+WordPress/gutenberg,11749,4894,7387,333,1137415,JavaScript,trunk,Other,False,public,2017-02-03T19:34:19Z,2026-08-28T16:45:15Z
+uBlockOrigin/uAssets,5978,1034,12,132,1910222,Adblock Filter List,master,GNU General Public License v3.0,False,public,2016-04-01T11:41:37Z,2026-08-28T16:47:36Z
+facebook/stylex,9976,461,223,52,18626,JavaScript,main,MIT License,False,public,2022-12-08T06:38:09Z,2026-08-28T16:48:06Z
+microsoft/FluidFramework,4946,585,194,70,768443,TypeScript,main,MIT License,False,public,2019-08-22T17:37:57Z,2026-08-28T16:44:52Z
+Remocn/remocn,1305,62,1,4,11092,TypeScript,main,MIT License,False,public,2026-04-07T22:37:41Z,2026-08-28T16:45:10Z
+NVIDIA-NeMo/Gym,1147,295,652,8,89777,Python,main,Apache License 2.0,False,public,2025-08-25T21:37:55Z,2026-08-28T16:46:41Z
+VivyetteTech/Shipping.py,0,0,0,1,2,Python,main,No License,False,public,2023-12-31T23:10:28Z,2024-04-23T02:37:51Z
+mikevelu/MVWT,0,0,0,1,11,Swift,main,No License,False,public,2023-12-31T23:39:23Z,2023-12-31T23:48:45Z
+tokermi1/datasciencecoursera1,0,0,0,1,0,,main,No License,False,public,2023-12-31T23:59:50Z,2023-12-31T23:59:51Z
+surya-032/cicd-implementation,0,1,0,1,21,JavaScript,main,No License,False,public,2023-12-31T23:51:18Z,2023-12-31T23:52:21Z
+whosumdotcom/aesposts231231,0,0,0,0,67954,,main,No License,False,public,2023-12-31T00:00:11Z,2023-12-31T00:00:11Z
+jacksturt/questasyApp,0,0,0,2,1952,TypeScript,main,No License,False,public,2023-12-19T01:00:09Z,2023-12-19T01:04:01Z
+MatthewBoden/Wreck-It-Realms,0,0,0,1,3292,JavaScript,main,No License,False,public,2023-12-31T23:52:39Z,2023-12-31T23:55:09Z
+amagee99/ColoradoCarpetsInvoicing,0,0,0,1,123,HTML,main,No License,False,public,2023-12-31T23:56:34Z,2023-12-31T23:59:09Z
+surajgoraya/ReverseSplash,0,0,0,1,47,Svelte,main,No License,False,public,2023-12-31T23:56:14Z,2023-12-31T23:57:27Z
+Ls-Jan/--deprecated--AutoJS_Elegant,3,0,0,1,61209,JavaScript,main,No License,False,public,2022-08-10T18:24:18Z,2023-12-31T23:54:23Z
+utnelson/Coffee-Wifi,0,0,0,1,47,Python,master,No License,False,public,2023-12-31T23:59:20Z,2024-01-04T20:50:44Z
+marcelobenedito/mynewyork-app,0,0,0,1,14246,Kotlin,main,No License,False,public,2023-12-31T23:56:37Z,2023-12-31T23:58:06Z
+La-Phoenix/mern_app_server,0,0,0,1,1539,JavaScript,main,No License,False,public,2023-12-31T23:52:52Z,2023-12-31T23:59:18Z
+nicolaschicaiza/webapp-fullstack-angular-backend-spring,0,0,0,1,112,Java,main,No License,False,public,2023-11-24T14:18:43Z,2024-01-04T02:24:01Z
+bayedieng/vits-rs,0,0,0,1,5,Rust,master,No License,False,public,2023-08-29T17:10:46Z,2023-12-31T21:19:30Z
+sz44/react-country-game,0,0,0,1,34,TypeScript,main,No License,False,public,2023-12-31T23:58:49Z,2024-07-31T18:54:02Z
+YusufYetunde/AirBnB_clone_v2,0,0,0,1,67,Python,master,No License,False,public,2023-11-23T04:24:16Z,2023-11-23T04:54:09Z
+bagussamito/laravel-belajar,0,0,0,1,23502,,main,No License,False,public,2023-12-31T12:26:14Z,2023-12-31T12:26:15Z
+Emichael8212/Hangman,0,0,0,1,2,Python,main,MIT License,False,public,2023-12-31T22:53:12Z,2023-12-31T23:59:04Z
+andrewdieppa/bitmap2600,0,0,0,1,19,HTML,main,No License,False,public,2023-12-30T22:34:48Z,2023-12-30T22:37:16Z
+victorisaacdev/BASIC-GTML,0,0,0,1,2951,HTML,main,MIT License,False,public,2023-12-29T10:21:28Z,2023-12-29T10:22:50Z
+BenjaminCruZZ/IPN,0,0,0,1,0,,main,No License,False,public,2023-12-31T23:58:34Z,2023-12-31T23:58:34Z
+nicolaschicaiza/webapp-fullstack-frontend-angular,0,0,0,1,225,TypeScript,main,No License,False,public,2023-11-24T14:17:42Z,2023-12-06T04:20:57Z
+Dreyuix/animacionhtml-css,0,0,0,1,263,,main,No License,False,public,2023-12-31T18:59:51Z,2024-05-31T06:54:23Z
+sksdemos/k8s-deploy-aap1,0,1,0,1,80,Jinja,main,Other,False,public,2022-10-08T17:37:47Z,2024-03-19T21:21:46Z
+tanho63/aoc.leaderboard,0,0,0,1,6949,HTML,master,Other,False,public,2021-12-05T02:44:20Z,2023-05-11T13:13:45Z
+samuelsolo/Odin-s_project,0,0,0,1,2,HTML,master,No License,False,public,2023-12-30T23:59:40Z,2023-12-31T23:29:41Z
+mehediinf/buttonSetListener,0,0,0,1,101,Java,master,No License,False,public,2023-12-31T23:52:56Z,2023-12-31T23:58:26Z
+mohamedarafa111111/moaz,0,0,0,1,0,,main,No License,False,public,2023-12-31T23:58:18Z,2023-12-31T23:58:19Z
+AmielRostan/unitTestingPractice,0,0,0,1,1850,JavaScript,main,No License,False,public,2023-12-31T23:57:22Z,2023-12-31T23:58:20Z
